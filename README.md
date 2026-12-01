@@ -10,8 +10,9 @@ Smartflow AI helps individuals and small businesses use AI safely: data manageme
 | --- | --- |
 | `templates/TEMPLATE.md` | Template for specifying an AI agent: purpose, boundaries, access, tests and version history. |
 | `skills/data-guard/SKILL.md` | Claude skill for safe data management: no deleting, to-delete folders, GDPR levels, confirmation before risky actions, admin log. |
+| `apps-script/` | Google Apps Script automations: invoicing from a client card, calendar mirroring, a time-tracking add-on for Google Calendar. |
 
-The skill instructions are written in Czech.
+The skill instructions and the Apps Script comments are written in Czech.
 
 ## Principles behind the work
 
